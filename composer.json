@@ -1,0 +1,13 @@
+{
+    "name": "serviteca/email-service",
+    "description": "Servicio de correo para Serviteca Premium",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "Serviteca\\": "lib/"
+        }
+    }
+}
+
